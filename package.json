@@ -1,0 +1,35 @@
+{
+  "name": "vimtasy",
+  "version": "1.0.0",
+  "description": "Interactive Vim challenge game - real Vim, real muscle memory.",
+  "type": "module",
+  "bin": {
+    "vimtasy": "./bin/vimtasy.js"
+  },
+  "scripts": {
+    "postinstall": "node scripts/postinstall.js",
+    "start": "node bin/vimtasy.js",
+    "dev": "node bin/vimtasy.js --no-open",
+    "test": "node --test",
+    "check": "node --check server/index.js && node --check client/app.js && node --test"
+  },
+  "keywords": [
+    "vim",
+    "neovim",
+    "vim-game",
+    "learn-vim",
+    "terminal-game"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@xterm/addon-fit": "^0.10.0",
+    "@xterm/xterm": "^5.5.0",
+    "express": "^5.1.0",
+    "node-pty": "^1.1.0",
+    "open": "^10.2.0",
+    "ws": "^8.18.3"
+  }
+}
